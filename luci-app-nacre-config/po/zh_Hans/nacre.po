@@ -1,0 +1,182 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: nacre\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Accent color"
+msgstr "强调色"
+
+msgid "Appearance settings for the nacre theme."
+msgstr "nacre 主题的外观设置。"
+
+msgid "Background blur behind the login card, in pixels (0–30)."
+msgstr "登录卡片后方背景的模糊程度，单位为像素（0–30）。"
+
+msgid "Background rejected: %s (%s)"
+msgstr "背景被拒绝：%s（%s）"
+
+msgid "Background removed."
+msgstr "已移除背景。"
+
+msgid "Background updated. It shows on the login page."
+msgstr "背景已更新，会显示在登录页。"
+
+msgid "Choose an image first."
+msgstr "请先选择图片。"
+
+msgid "Color mode"
+msgstr "色彩模式"
+
+msgid "Conn"
+msgstr "连接"
+
+msgid "Could not save the setting."
+msgstr "无法保存设置。"
+
+msgid "Could not write the background file."
+msgstr "无法写入背景文件。"
+
+msgid "Current background"
+msgstr "当前背景"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "Expecting a hex color like #A1B5D8"
+msgstr "请输入十六进制色码，例如 #A1B5D8"
+
+msgid "Follow system"
+msgstr "跟随系统"
+
+msgid "Grant access to nacre theme settings"
+msgstr "允许访问 nacre 主题设置"
+
+msgid "Image"
+msgstr "图片"
+
+msgid "JPEG or PNG, any size: it is scaled to at most %d px on the long side."
+msgstr "JPEG 或 PNG，不限尺寸：长边会缩小到最多 %d 像素。"
+
+msgid "Lavender"
+msgstr "薰衣草紫"
+
+msgid "Light"
+msgstr "浅色"
+
+msgid "Load"
+msgstr "负载"
+
+msgid "Login background"
+msgstr "登录页背景"
+
+msgid "Login card blur"
+msgstr "登录卡片模糊"
+
+msgid "Login card opacity"
+msgstr "登录卡片不透明度"
+
+msgid "Main menu"
+msgstr "主菜单"
+
+msgid "Not connected"
+msgstr "未连接"
+
+msgid "Not enough free space on the router."
+msgstr "路由器的剩余空间不足。"
+
+msgid "Only JPEG and PNG images are accepted."
+msgstr "只接受 JPEG 和 PNG 图片。"
+
+msgid "Opacity of the login card, in percent (40–100)."
+msgstr "登录卡片的不透明度，单位为百分比（40–100）。"
+
+msgid "Original photos may carry location (GPS) metadata. The image is re-encoded to JPEG in your browser before upload, which removes it."
+msgstr "原始照片可能含有位置（GPS）信息。图片上传前会先在浏览器中重新编码为 JPEG，以移除这些信息。"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Rose"
+msgstr "玫瑰粉"
+
+msgid "Sage"
+msgstr "鼠尾草绿"
+
+msgid "Sky"
+msgstr "天空蓝"
+
+msgid "Status line"
+msgstr "状态栏"
+
+msgid "Teal"
+msgstr "青绿色"
+
+msgid "Terracotta"
+msgstr "赤陶橘"
+
+msgid "The background image is public: anyone on your LAN can load it without logging in, and so can anyone on the internet if LuCI is reachable from there. Do not upload private photos."
+msgstr "背景图是公开的：局域网内任何人无需登录即可加载；如果 LuCI 可从互联网访问，网上的任何人也都能读取。请勿上传私人照片。"
+
+msgid "The browser could not encode the image."
+msgstr "浏览器无法编码这张图片。"
+
+msgid "The browser could not read this image."
+msgstr "浏览器无法读取这张图片。"
+
+msgid "The image is larger than 5 MiB."
+msgstr "图片超过 5 MiB。"
+
+msgid "The router could not apply the background."
+msgstr "路由器无法应用背景。"
+
+msgid "The upload did not arrive."
+msgstr "路由器没有收到上传的文件。"
+
+msgid "The uploaded file is not a regular file."
+msgstr "上传的不是普通文件。"
+
+msgid "Toggle menu"
+msgstr "切换菜单"
+
+msgid "Upload"
+msgstr "上传"
+
+msgid "Upload request failed: %s"
+msgstr "上传请求失败：%s"
+
+msgid "Used for the active menu item, primary buttons and the login page host name. Hex, like #A1B5D8."
+msgstr "用于当前所在的菜单项、主要按钮和登录页主机名。以十六进制表示，例如 #A1B5D8。"
+
+msgid "unknown error"
+msgstr "未知错误"
+
+msgid "WAN"
+msgstr "WAN"
+
+msgid "WAN traffic"
+msgstr "WAN 流量"
+
+msgid "last %d minutes"
+msgstr "最近 %d 分钟"
+
+msgid "peak"
+msgstr "峰值"
+
+msgid "WAN download and upload rate"
+msgstr "WAN 下载与上传速率"
+
+msgid "collected %s of %d minutes"
+msgstr "已收集 %s/%d 分钟"
+
+msgid "WAN interfaces"
+msgstr "WAN 接口"
+
+msgid "Interfaces the status line and traffic chart treat as uplinks. Leave empty to detect them from the IPv4 default route; pick them to also see an uplink that is down."
+msgstr "状态栏与流量图视为对外线路的接口。留空则按 IPv4 默认路由自动判断；手动指定后，断线的线路也会显示出来。"
+
+msgid "No default route"
+msgstr "没有默认路由"
